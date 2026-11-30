@@ -1,0 +1,1189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e7c6b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="mobile-web-app-capable" content="yes">
+<title>尿酸记录</title>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFk0lEQVR4nLVXa2xURRT+zszs3t0+QmtLitZAVIQKhQooIBAJSCsSq5BKeYXgm5iGGIx//GEAEwV/kCgvgViRxICWEInx8aMEI9FUxASaFCFQQbG0Fgt90KX7uHfGnNndAoHddkUmmWTuzJnvnDnnO2fuELgtXCixb5+Xs+TpQp2dU2OMriKNkYAOACDcXjOACBuBZiKxX4R6t/bu/bojqZOSg+znF5Ybv9xBQt5nPA/QGv9rEwIkJYz2zlHUWxn6dF8967any3558WyjZD2LwXVdABJEt3vyG5sxBoAHpRQATa5XHvr480OUW7O8wIu5jfCpYsRcF0QscOeaMS58SiHmXpA+VaZcrVfJrECxCUc9SHFnldtGCp72KCtQ7EaiqxQJqjbaGEiRscuTUYp7N7OtrJN1KxLyAcBQRgaYuPKY5/IQfqniRgweQTAI61aQwp+x+QCibgz3Dy2CEALN7W1wfH5oa05Gzc8hyHQTlJDovdqLDQuWwFE+PPXhuwgGg5ximWNBiIw2SBLojYQxZfRYVI6bAEECM8aMQ8PZ08hxgvBMZvVDWAMy6EJJeAS8M6/KKue2bl5V/1rGeBiUIIGkgM/nQ2d3J+aVTkBFSak9LffZDz6EyvGT0Nl92cqwLO8ZDLYaDAeIhGV5V+QqKidNxQfzl4IzlxK05zHPcVYeOHEc2X7HknMw6Um5b9eklWIlDBT1XGx6dglenTLTzvOmpOnXj3f9+hNqvvwMkt3Lhg+QGWogEnK+Xwn3obZqBV54ZDpcrSGIbL9mJOy8EsLKOEph+Re1yA0EB/SCSBcfqSR6omE8V/aoBY55XK2FVchuTzKe51n5+u+/xYxtG7D04SlYOvExdEfCFiMtCYkJlqJzUJlUb0yfY08ieI5jn/AApyQr90mJo3/9gU0/HsT8sROscaunP4GA48BQanzuKT3Ad3ef9jBy6DBMvGd4vO4nSnBHqBezPnofe44dscpPXmzD/N1bsHvRS3hz5pPWQ2XD7kVJ0d3o8zwImdoLKhUHmEAxRDE8/y74pYSntXV/a08X5uzciMqScdh55DC+OnEMTe2t2FhZjYpRYxFNhINlR+QXoPFiqz1Mqh8cBc7ZW7MPhmMkZD8Zm/6+gMpdm+0pa6bNsq5+/cAerH68AovLJsPVXtzYBPF4L2PYmpAoWjcZQKnqABH8SqEtdKWf4S3dnVhb8QxWTJrWH/vNC5ZZcTaG7whuko03Bq2hHothC1mKZFCpQsAOC/r9ON3VgVOXL2JMQRHmji61a8x+Vs6YWut+UiYN4fZ7ZwdOXv4HQcexWLZKZZ6GCiEvhu3HG6yCiOvGuZBwJ0PGC841cF7n7+2NP6MnFon/Av7Xu8AFkJeVjdqmX1D/5xlbYPjOT57yBo8Zg5iOh+Vwy1lrAO9ljPR1QIq0eUqcKkph2Xd7cfD8GfiEtCe0v7iJy4jHPMdrP7ScxaJv9kBIYXtabClAedvWRkDk5wJzMxETzwoiRLVnifXa+Kl4pXQyRuUX3iDa3HUJtSeOYktjg4VypIx7KoFxM7YtalHK277uN/hUCVzPHuTWXOUFsu7vivShIJCF0oIijMjNt2vnr3Sh6VI7OsIh5DnBftk0TUNJQsw9pYwUdcJx1hj3qk53McXLCKEwK9fGuqG9BYfbzttZnxAIKp9d45AkZVODaUOOI7TWdZS7+70C6ZpG4fcVm0gs8TBJf4PxFc2pd/11zOEZ6Oq1RhnjkuNTOhq74CkqsxhDPlk/Wzr+esAIawTMHXqakcfKAdJeJFre/eJbhwTq6iQPEAnPNUTnKDdLUcDhd0LG/3cpO7M94BBjsw7WZXXW1cUfpzxAdbWXs2NNoX/IkBpjUAWtR8KYAL8fbuvknLFEYQjRTIT90e7urb0r13Ukdf4LmnJUzW9hfxQAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{
+  --bg:#f2f7f5; --card:#ffffff; --ink:#0d1f1c; --muted:#6b807c;
+  --line:#e3ecea; --brand:#0e7c6b; --brand-2:#12a58c; --brand-soft:#e4f4f0;
+  --ok:#16a34a; --warn:#df8a00; --bad:#e5484d;
+  --radius:18px;
+  --shadow:0 1px 2px rgba(13,31,28,.05), 0 12px 28px -22px rgba(13,31,28,.45);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0b1614; --card:#12211e; --ink:#e9f2f0; --muted:#8ba39e;
+    --line:#1e302c; --brand:#2dd4bf; --brand-2:#14b8a6; --brand-soft:#10312c;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 12px 28px -22px rgba(0,0,0,.9);
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink); font-size:16px; line-height:1.5;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased; font-feature-settings:"tnum";
+  padding-bottom:calc(84px + env(safe-area-inset-bottom)); overflow-x:hidden;
+}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+input,textarea{font:inherit;color:inherit}
+h1,h2,h3,p{margin:0}
+.hidden{display:none !important}
+
+.wrap{max-width:520px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px 8px}
+.page-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:14px;padding:0 2px}
+.eyebrow{font-size:13px;color:var(--muted);letter-spacing:.02em}
+.page-head h1{font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.streak{font-size:12px;color:var(--brand);background:var(--brand-soft);padding:5px 10px;border-radius:999px;font-weight:600}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:16px;margin-bottom:12px;
+}
+.card-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.card-head h2{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.hint{font-size:12px;color:var(--muted)}
+.muted{color:var(--muted)}
+
+/* ---- entry ---- */
+.entry-card{background:linear-gradient(150deg,#0a6a5b 0%,#0e7c6b 45%,#12937d 100%);border:0;color:#fff;box-shadow:0 14px 34px -20px rgba(10,106,91,.95);padding:18px}
+.entry-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.entry-title{font-size:14px;font-weight:600;opacity:.9}
+.unit-chip{font-size:12px;background:rgba(255,255,255,.16);color:#fff;padding:4px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+.entry-input{display:flex;align-items:center;gap:10px}
+.round-btn{
+  width:44px;height:44px;flex:0 0 44px;border-radius:50%;background:rgba(255,255,255,.14);
+  color:#fff;font-size:22px;line-height:1;display:grid;place-items:center;
+}
+.round-btn:active{background:rgba(255,255,255,.26)}
+.value-box{flex:1;min-width:0;display:flex;align-items:baseline;justify-content:center;gap:6px}
+#valueInput{
+  width:100%;min-width:0;background:none;border:0;outline:none;color:#fff;
+  font-size:52px;font-weight:800;letter-spacing:-.03em;text-align:center;padding:0;
+}
+#valueInput::placeholder{color:rgba(255,255,255,.35)}
+.value-unit{font-size:13px;opacity:.75;white-space:nowrap}
+.note-field{
+  width:100%;margin-top:12px;background:rgba(255,255,255,.12);border:0;border-radius:12px;
+  padding:11px 13px;color:#fff;outline:none;
+}
+.note-field::placeholder{color:rgba(255,255,255,.55)}
+.btn{
+  display:block;width:100%;padding:13px;border-radius:13px;font-weight:700;font-size:15px;
+  text-align:center;transition:transform .06s ease;
+}
+.btn:active{transform:scale(.985)}
+.btn.primary{background:#fff;color:#0a5f52;margin-top:12px}
+.btn.ghost{background:var(--brand-soft);color:var(--brand);margin-top:8px;font-weight:600}
+.btn.danger{background:rgba(229,72,77,.1);color:var(--bad);margin-top:8px;font-weight:600}
+.btn.plain{background:var(--bg);color:var(--ink);font-weight:600;margin-top:8px}
+
+/* ---- chips ---- */
+.behav-group{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
+.behav-group:last-child{margin-bottom:0}
+.behav-label{flex:0 0 34px;font-size:12px;font-weight:700;padding-top:7px}
+.behav-label.good{color:var(--ok)}
+.behav-label.train{color:#3b82f6}
+.behav-label.bad{color:var(--bad)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;flex:1}
+.chip{
+  font-size:13px;padding:6px 12px;border-radius:999px;background:var(--bg);
+  color:var(--muted);border:1px solid transparent;transition:.12s;
+}
+.chip.on.good{background:rgba(22,163,74,.12);color:var(--ok);border-color:rgba(22,163,74,.25);font-weight:600}
+.chip.on.train{background:rgba(59,130,246,.12);color:#3b82f6;border-color:rgba(59,130,246,.28);font-weight:600}
+.chip.on.bad{background:rgba(229,72,77,.12);color:var(--bad);border-color:rgba(229,72,77,.25);font-weight:600}
+
+/* ---- history ---- */
+.day-group{margin-bottom:6px}
+.day-title{font-size:12px;color:var(--muted);font-weight:600;padding:10px 2px 6px;display:flex;justify-content:space-between}
+.rec{
+  display:flex;align-items:center;gap:12px;width:100%;text-align:left;
+  padding:11px 2px;border-bottom:1px solid var(--line);
+}
+.rec:last-child{border-bottom:0}
+.rec-dot{width:8px;height:8px;border-radius:50%;flex:0 0 8px}
+.rec-main{flex:1;min-width:0}
+.rec-val{display:block;font-size:18px;font-weight:700;letter-spacing:-.01em}
+.rec-val small{font-size:11px;font-weight:500;color:var(--muted);margin-left:2px}
+.rec-note{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.rec-time{font-size:12px;color:var(--muted)}
+.empty{padding:26px 6px;text-align:center;color:var(--muted);font-size:14px}
+.empty b{display:block;font-size:15px;color:var(--ink);margin-bottom:4px}
+
+/* ---- analysis ---- */
+.target-card{padding:16px}
+.target-row{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:12px}
+.target-value{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:2px}
+.target-value small{font-size:12px;font-weight:500;color:var(--muted);margin-left:4px}
+.rate-wrap{text-align:right}
+.rate-num{font-size:26px;font-weight:800;color:var(--brand);line-height:1.1}
+.rate-num span{font-size:26px}
+.bar{height:8px;border-radius:999px;background:var(--bg);overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#12a58c,#0e7c6b);transition:width .5s ease;width:0}
+#rateHint{margin-top:8px}
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:var(--shadow);text-align:center}
+.stat .num{font-size:20px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.chart{width:100%}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.seg{display:inline-flex;background:var(--bg);border-radius:10px;padding:2px}
+.seg button{font-size:12px;padding:5px 9px;border-radius:8px;color:var(--muted);font-weight:600}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.analysis-item{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.analysis-item:first-child{border-top:0;padding-top:0;margin-top:0}
+.ai-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.ai-date{font-size:13px;font-weight:700}
+.ai-val{font-size:13px;font-weight:700;color:var(--bad)}
+.ai-row{display:flex;gap:8px;font-size:12px;padding:4px 0;align-items:flex-start}
+.ai-tag{flex:0 0 44px;color:var(--muted);font-weight:600;padding-top:1px}
+.ai-body{flex:1;display:flex;flex-wrap:wrap;gap:5px}
+.mini{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--bg);color:var(--muted)}
+.mini.bad{background:rgba(229,72,77,.1);color:var(--bad)}
+.mini.good{background:rgba(22,163,74,.1);color:var(--ok)}
+.mini.train{background:rgba(59,130,246,.12);color:#3b82f6}
+
+/* ---- meds ---- */
+.link-btn{font-size:12px;font-weight:700;color:var(--brand)}
+.med-row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 2px;border-bottom:1px solid var(--line)}
+.med-row:last-child{border-bottom:0}
+.med-dot{width:8px;height:8px;border-radius:50%;flex:0 0 8px}
+.med-main{flex:1;min-width:0}
+.med-name{display:block;font-size:14px;font-weight:700}
+.med-name small{font-weight:500;color:var(--muted);font-size:12px;margin-left:4px}
+.med-range{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+.med-badge{font-size:10px;padding:2px 7px;border-radius:999px;background:var(--brand-soft);color:var(--brand);font-weight:700;flex:0 0 auto}
+.med-badge.off{background:var(--bg);color:var(--muted)}
+.med-legend{display:none;flex-wrap:wrap;gap:6px 14px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.med-legend .lg{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--muted)}
+.med-legend .lg i{width:8px;height:8px;border-radius:2px;display:inline-block;flex:0 0 8px}
+
+/* ---- settings ---- */
+.set-row{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);gap:12px}
+.set-row:last-child{border-bottom:0}
+.set-row .label{font-size:14px}
+.set-row input[type=number]{
+  width:92px;text-align:right;background:var(--bg);border:1px solid var(--line);
+  border-radius:9px;padding:7px 10px;outline:none;font-weight:600;
+}
+.foot-note{font-size:11px;color:var(--muted);text-align:center;padding:14px 8px 6px;line-height:1.6}
+
+/* ---- tabbar ---- */
+.tabbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:40;
+  display:flex;justify-content:space-around;align-items:center;
+  padding:8px 8px calc(8px + env(safe-area-inset-bottom));
+  background:color-mix(in srgb, var(--card) 88%, transparent);
+  border-top:1px solid var(--line);backdrop-filter:saturate(180%) blur(14px);
+}
+@media (prefers-color-scheme: light){ .tabbar{background:rgba(255,255,255,.88)} }
+.tab{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--muted);flex:1;padding:4px 0;font-weight:600}
+.tab svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab.on{color:var(--brand)}
+.tab.on svg{stroke-width:2.2}
+
+/* ---- sheet ---- */
+.scrim{position:fixed;inset:0;background:rgba(6,18,16,.45);opacity:0;pointer-events:none;transition:opacity .22s;z-index:50}
+.scrim.show{opacity:1;pointer-events:auto}
+.sheet{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);
+  border-radius:24px 24px 0 0;padding:8px 18px calc(20px + env(safe-area-inset-bottom));
+  transform:translateY(102%);transition:transform .26s cubic-bezier(.32,.72,0,1);
+  max-height:92vh;overflow:auto;max-width:520px;margin:0 auto;
+}
+.sheet.open{transform:translateY(0)}
+.sheet-grab{width:38px;height:4px;border-radius:99px;background:var(--line);margin:6px auto 14px}
+.sheet h3{font-size:18px;font-weight:800;margin-bottom:14px}
+.field{margin-bottom:12px}
+.field > label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px;font-weight:600}
+.field input[type=number],.field input[type=datetime-local],.field input[type=text],.field input[type=date],.field textarea{
+  width:100%;background:var(--bg);border:1px solid var(--line);border-radius:12px;
+  padding:11px 13px;outline:none;
+}
+.field.two{display:flex;gap:10px}
+.field.two > div{flex:1;min-width:0}
+.field input[type=number]{font-size:26px;font-weight:800;text-align:center}
+.field textarea{resize:none;min-height:72px}
+.sheet-actions{display:flex;gap:10px;margin-top:6px}
+.sheet-actions .btn{margin-top:0}
+.sheet-actions .btn.primary{background:#0e7c6b;color:#fff}
+.sheet-actions .btn.danger{background:rgba(229,72,77,.12)}
+
+/* ---- toast ---- */
+.toast{
+  position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,12px);
+  background:#0d1f1c;color:#fff;font-size:13px;padding:10px 18px;border-radius:999px;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;white-space:nowrap;max-width:86vw;
+  overflow:hidden;text-overflow:ellipsis;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<main class="wrap">
+
+  <!-- ============ 记录 ============ -->
+  <section class="view" id="v-record">
+    <header class="page-head">
+      <div>
+        <p class="eyebrow" id="todayText">—</p>
+        <h1>记录</h1>
+      </div>
+      <span class="streak" id="streakText"></span>
+    </header>
+
+    <div class="card entry-card">
+      <div class="entry-top">
+        <span class="entry-title">尿酸值</span>
+        <span class="unit-chip" id="unitChip">μmol/L</span>
+      </div>
+      <div class="entry-input">
+        <button class="round-btn" data-step="-5" aria-label="减五">−</button>
+        <div class="value-box">
+          <input id="valueInput" type="text" inputmode="decimal" placeholder="—" autocomplete="off" aria-label="尿酸值" size="4">
+        </div>
+        <button class="round-btn" data-step="5" aria-label="加五">＋</button>
+      </div>
+      <input id="noteInput" class="note-field" placeholder="加个备注：昨晚聚餐、今晨空腹…" maxlength="120">
+      <button class="btn primary" id="saveBtn">保存</button>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>今日行为</h2><span class="hint" id="behavHint"></span></div>
+      <div class="behav-group">
+        <span class="behav-label good">积极</span>
+        <div class="chips" id="posChips"></div>
+      </div>
+      <div class="behav-group">
+        <span class="behav-label train">训练</span>
+        <div class="chips" id="trainChips"></div>
+      </div>
+      <div class="behav-group">
+        <span class="behav-label bad">消极</span>
+        <div class="chips" id="negChips"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>用药</h2><button class="link-btn" id="addMedBtn">＋ 添加</button></div>
+      <div id="medList"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>历史记录</h2><span class="hint" id="histCount"></span></div>
+      <div id="historyList"></div>
+    </div>
+  </section>
+
+  <!-- ============ 分析 ============ -->
+  <section class="view hidden" id="v-analysis">
+    <header class="page-head">
+      <div>
+        <p class="eyebrow">目标与趋势</p>
+        <h1>分析</h1>
+      </div>
+      <div class="seg" id="rangeSeg">
+        <button data-r="7">7天</button>
+        <button data-r="30" class="on">30天</button>
+        <button data-r="90">90天</button>
+        <button data-r="0">全部</button>
+      </div>
+    </header>
+
+    <div class="card target-card">
+      <div class="target-row">
+        <div>
+          <p class="hint">目标值</p>
+          <p class="target-value"><span id="targetShow">360</span><small>μmol/L</small></p>
+        </div>
+        <div class="rate-wrap">
+          <div class="rate-num"><span id="rateNum">0</span>%</div>
+          <p class="hint">达标率</p>
+        </div>
+      </div>
+      <div class="bar"><div class="bar-fill" id="rateBar"></div></div>
+      <p class="hint" id="rateHint">还没有记录</p>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat"><p class="hint">平均</p><p class="num" id="stAvg">—</p></div>
+      <div class="stat"><p class="hint">最高</p><p class="num" id="stMax">—</p></div>
+      <div class="stat"><p class="hint">最低</p><p class="num" id="stMin">—</p></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>趋势</h2><span class="hint" id="chartHint"></span></div>
+      <div class="chart" id="chartWrap"><svg id="chart"></svg></div>
+      <div class="med-legend" id="medLegend"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>超标日剖析</h2><span class="hint">对照前一日行为</span></div>
+      <div id="analysisList"></div>
+    </div>
+  </section>
+
+  <!-- ============ 我的 ============ -->
+  <section class="view hidden" id="v-me">
+    <header class="page-head">
+      <div>
+        <p class="eyebrow">设置与数据</p>
+        <h1>我的</h1>
+      </div>
+    </header>
+
+    <div class="card">
+      <div class="set-row">
+        <span class="label">目标尿酸值</span>
+        <input type="number" id="targetInput" min="100" max="600" step="10">
+      </div>
+      <div class="set-row">
+        <span class="label">显示单位</span>
+        <div class="seg" id="unitSeg">
+          <button data-u="umol">μmol/L</button>
+          <button data-u="mgdl">mg/dL</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head" style="margin-bottom:6px"><h2>数据</h2></div>
+      <button class="btn ghost" id="exportCsv">导出 CSV（给医生看）</button>
+      <button class="btn ghost" id="exportJson">导出备份 JSON</button>
+      <button class="btn ghost" id="importBtn">导入（CSV / JSON）</button>
+      <input type="file" id="fileInput" accept=".json,.csv,text/csv,application/json" hidden>
+      <button class="btn danger" id="clearBtn">清空全部数据</button>
+    </div>
+
+    <div class="card">
+      <div class="card-head" style="margin-bottom:6px"><h2>关于</h2></div>
+      <p class="hint" style="line-height:1.7">
+        所有数据只存在这台手机的浏览器里，不上传、不联网。<br>
+        用药记录会在趋势图上高亮对应区间，导出 CSV 时会带上「当日用药」一列。<br>
+        高尿酸血症诊断切点 420 μmol/L；痛风患者控制目标通常 &lt;360 μmol/L，有痛风石者 &lt;300 μmol/L。参考区间因实验室而异。<br>
+        本工具仅用于个人记录，不构成医疗建议。
+      </p>
+      <button class="btn plain" id="demoBtn">载入演示数据</button>
+    </div>
+
+    <p class="foot-note">尿酸记录 · 本地版 v1.1</p>
+  </section>
+
+</main>
+
+<nav class="tabbar">
+  <button class="tab on" data-view="record">
+    <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+    <span>记录</span>
+  </button>
+  <button class="tab" data-view="analysis">
+    <svg viewBox="0 0 24 24"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/></svg>
+    <span>分析</span>
+  </button>
+  <button class="tab" data-view="me">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.2-3.6 3.8-5.2 7-5.2s5.8 1.6 7 5.2"/></svg>
+    <span>我的</span>
+  </button>
+</nav>
+
+<div class="scrim" id="scrim"></div>
+
+<div class="sheet" id="editSheet" role="dialog" aria-modal="true" aria-label="编辑记录">
+  <div class="sheet-grab"></div>
+  <h3>编辑记录</h3>
+  <div class="field">
+    <label for="eValue">尿酸值（μmol/L）</label>
+    <input type="number" id="eValue" inputmode="decimal" step="1">
+  </div>
+  <div class="field">
+    <label for="eTime">测量时间</label>
+    <input type="datetime-local" id="eTime">
+  </div>
+  <div class="field">
+    <label for="eNote">备注</label>
+    <textarea id="eNote" maxlength="120" placeholder="当时的饮食、用药、身体感觉…"></textarea>
+  </div>
+  <div class="sheet-actions">
+    <button class="btn danger" id="eDelete" style="margin:0">删除</button>
+    <button class="btn primary" id="eSave" style="margin:0">保存</button>
+  </div>
+  <button class="btn plain" id="eCancel">取消</button>
+</div>
+
+<div class="sheet" id="medSheet" role="dialog" aria-modal="true" aria-label="编辑用药">
+  <div class="sheet-grab"></div>
+  <h3 id="medTitle">添加用药</h3>
+  <div class="field">
+    <label for="mName">药名</label>
+    <input type="text" id="mName" placeholder="非布司他 / 别嘌醇 / 苯溴马隆" maxlength="20">
+  </div>
+  <div class="field">
+    <label for="mDose">剂量</label>
+    <input type="text" id="mDose" placeholder="40mg / 1片 / 0.5g" maxlength="20">
+  </div>
+  <div class="field two">
+    <div><label for="mStart">开始日期</label><input type="date" id="mStart"></div>
+    <div><label for="mEnd">结束日期</label><input type="date" id="mEnd"></div>
+  </div>
+  <p class="hint" style="margin:-6px 0 14px">结束日期留空 = 仍在服用</p>
+  <div class="sheet-actions">
+    <button class="btn danger" id="mDelete" style="margin:0">删除</button>
+    <button class="btn primary" id="mSave" style="margin:0">保存</button>
+  </div>
+  <button class="btn plain" id="mCancel">取消</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+
+const $  = (s,r=document)=>r.querySelector(s);
+const $$ = (s,r=document)=>Array.from(r.querySelectorAll(s));
+const KEY = 'ua-personal-v1';
+const MGD = 59.48;               // 1 mg/dL = 59.48 μmol/L
+const POS = ['多喝水','早睡','忌口','按时服药','心情好'];
+const TRAIN = ['胸','腿','肩','背','有氧'];
+const NEG = ['饮酒','海鲜','动物内脏','火锅','烧烤','熬夜','剧烈运动','饮水少','受凉'];
+
+const DEFAULTS = {v:1, unit:'umol', target:360, range:30, records:[], days:{}, meds:[]};
+const MED_COLORS = ['#3b82f6','#8b5cf6','#ec4899','#f59e0b','#10b981'];
+
+let S = load();
+let editId = null;
+let medEditId = null;
+
+/* ---------------- storage ---------------- */
+function load(){
+  const base = JSON.parse(JSON.stringify(DEFAULTS));
+  try{
+    const raw = localStorage.getItem(KEY);
+    if(!raw) return base;
+    const p = JSON.parse(raw);
+    const s = Object.assign(base, p);
+    s.records = (Array.isArray(p.records)?p.records:[])
+      .filter(r=>r && isFinite(r.value) && isFinite(r.ts))
+      .map(r=>({id:r.id||uid(), ts:+r.ts, value:+r.value, note:String(r.note||'')}));
+    s.days = (p.days && typeof p.days==='object') ? p.days : {};
+    s.meds = (Array.isArray(p.meds)?p.meds:[])
+      .filter(m => m && m.id && m.name && isFinite(m.start))
+      .map(m => ({
+        id: m.id,
+        name: String(m.name).slice(0,20),
+        dose: String(m.dose||'').slice(0,20),
+        start: +m.start,
+        end: isFinite(m.end) ? +m.end : null,
+        color: (Math.abs(+m.color||0) % MED_COLORS.length)
+      }));
+    s.target = +s.target || 360;
+    if(!['umol','mgdl'].includes(s.unit)) s.unit='umol';
+    if(![7,30,90,0].includes(+s.range)) s.range = 30;
+    return s;
+  }catch(e){ console.warn(e); return base; }
+}
+function persist(){
+  try{ localStorage.setItem(KEY, JSON.stringify(S)); }
+  catch(e){ toast('保存失败，请导出备份'); }
+}
+function uid(){ return 'r'+Date.now().toString(36)+Math.random().toString(36).slice(2,7); }
+
+/* ---------------- helpers ---------------- */
+const pad = n => String(n).padStart(2,'0');
+function dayKey(ts){ const d=new Date(ts); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
+function keyToTs(k){ const [y,m,d]=k.split('-').map(Number); return new Date(y,m-1,d).getTime(); }
+function prevKey(k){ return dayKey(keyToTs(k)-86400000); }
+function hm(ts){ const d=new Date(ts); return pad(d.getHours())+':'+pad(d.getMinutes()); }
+function md(ts){ const d=new Date(ts); return (d.getMonth()+1)+'月'+d.getDate()+'日'; }
+function dayLabel(k){
+  const t = keyToTs(k), n = new Date();
+  const today = dayKey(n.getTime()), yest = dayKey(n.getTime()-86400000);
+  if(k===today) return '今天';
+  if(k===yest) return '昨天';
+  const d = new Date(t);
+  return (d.getFullYear()!==n.getFullYear()? d.getFullYear()+'年' : '') + (d.getMonth()+1)+'月'+d.getDate()+'日';
+}
+function toDisp(v){ return S.unit==='umol' ? Math.round(v) : (v/MGD).toFixed(1); }
+function fromDisp(n){ return S.unit==='umol' ? n : n*MGD; }
+function unitName(){ return S.unit==='umol' ? 'μmol/L' : 'mg/dL'; }
+function statusOf(v){
+  if(v <= S.target) return {k:'ok', color:'#16a34a', label:'达标'};
+  if(v <= 420) return {k:'warn', color:'#df8a00', label:'略高'};
+  return {k:'bad', color:'#e5484d', label:'偏高'};
+}
+function toast(msg){
+  const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toast._t); toast._t = setTimeout(()=>t.classList.remove('show'), 1900);
+}
+function esc(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function sortedRecords(){ return S.records.slice().sort((a,b)=>b.ts-a.ts); }
+
+/* ---------------- render: header ---------------- */
+function renderHeader(){
+  const n = new Date();
+  const wd = ['周日','周一','周二','周三','周四','周五','周六'][n.getDay()];
+  $('#todayText').textContent = (n.getMonth()+1)+'月'+n.getDate()+'日 · '+wd;
+  const today = dayKey(n.getTime());
+  const b = S.days[today] || {pos:[],neg:[]};
+  const k = (b.pos||[]).length + (b.neg||[]).length;
+  $('#streakText').textContent = k ? '今日已记 '+k+' 项行为' : '';
+  $('#streakText').style.display = k ? '' : 'none';
+}
+
+/* ---------------- render: entry ---------------- */
+function renderEntry(){
+  $('#unitChip').textContent = unitName();
+  $('#valueInput').placeholder = S.unit==='umol' ? '360' : '6.1';
+}
+
+/* ---------------- render: behaviors ---------------- */
+function renderBehaviors(){
+  const k = dayKey(Date.now());
+  const b = S.days[k] || {pos:[],neg:[]};
+  b.pos = b.pos || []; b.neg = b.neg || [];
+
+  const mk = (list, kind, tone) => list.map(t=>{
+    const on = b[kind].includes(t);
+    return '<button class="chip '+(on?'on ':'')+tone+'" data-behav="'+kind+'" data-tag="'+esc(t)+'">'+esc(t)+'</button>';
+  }).join('');
+  $('#posChips').innerHTML = mk(POS,'pos','good');
+  $('#trainChips').innerHTML = mk(TRAIN,'pos','train');
+  $('#negChips').innerHTML = mk(NEG,'neg','bad');
+  const total = b.pos.length + b.neg.length;
+  $('#behavHint').textContent = total ? '已记 '+total+' 项' : '点一下就能记';
+}
+
+/* ---------------- render: history ---------------- */
+function renderHistory(){
+  const recs = sortedRecords();
+  $('#histCount').textContent = recs.length ? '共 '+recs.length+' 条' : '';
+  const box = $('#historyList');
+  if(!recs.length){
+    box.innerHTML = '<div class="empty"><b>还没有记录</b>在上面输入今天的尿酸值，点「保存」</div>';
+    return;
+  }
+  let html = '', lastDay = '';
+  for(const r of recs){
+    const k = dayKey(r.ts);
+    if(k !== lastDay){
+      if(lastDay) html += '</div>';
+      html += '<div class="day-group"><div class="day-title"><span>'+dayLabel(k)+'</span><span>'+k.slice(5).replace('-','/')+'</span></div>';
+      lastDay = k;
+    }
+    const st = statusOf(r.value);
+    html += '<button class="rec" data-id="'+r.id+'">'
+      + '<span class="rec-dot" style="background:'+st.color+'"></span>'
+      + '<span class="rec-main"><span class="rec-val">'+toDisp(r.value)+'<small>'+unitName()+'</small></span>'
+      + (r.note? '<span class="rec-note">'+esc(r.note)+'</span>' : '<span class="rec-note" style="opacity:.5">无备注</span>')
+      + '</span>'
+      + '<span class="rec-time">'+hm(r.ts)+'</span>'
+      + '</button>';
+  }
+  html += '</div>';
+  box.innerHTML = html;
+}
+
+/* ---------------- render: meds ---------------- */
+function tsToInput(ts){ const d=new Date(ts); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
+function inputToTs(s, end){
+  const m = String(s||'').match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if(!m) return null;
+  return new Date(+m[1], +m[2]-1, +m[3], end?23:0, end?59:0, end?59:0, end?999:0).getTime();
+}
+function medActive(m){ const now = Date.now(); return m.start <= now && (!m.end || m.end >= now); }
+
+function renderMeds(){
+  const box = $('#medList');
+  const list = (S.meds||[]).slice().sort((a,b)=>b.start-a.start);
+  if(!list.length){
+    box.innerHTML = '<div class="empty" style="padding:18px 4px"><b>还没有用药记录</b>添加后会在趋势图上高亮这段用药区间</div>';
+    return;
+  }
+  box.innerHTML = list.map(m=>{
+    const c = MED_COLORS[m.color % MED_COLORS.length];
+    const on = medActive(m);
+    const range = md(m.start) + (m.end ? ' – ' + md(m.end) : ' 起');
+    return '<button class="med-row" data-mid="'+m.id+'">'
+      + '<span class="med-dot" style="background:'+c+'"></span>'
+      + '<span class="med-main"><span class="med-name">'+esc(m.name)+(m.dose?'<small>'+esc(m.dose)+'</small>':'')+'</span>'
+      + '<span class="med-range">'+range+'</span></span>'
+      + '<span class="med-badge'+(on?'':' off')+'">'+(on?'进行中':'已停')+'</span>'
+      + '</button>';
+  }).join('');
+}
+
+/* ---------------- render: stats ---------------- */
+function inRange(){
+  if(!S.range) return sortedRecords();
+  const cut = Date.now() - S.range*86400000;
+  return sortedRecords().filter(r=>r.ts >= cut);
+}
+function renderStats(){
+  const list = inRange();
+  const label = S.range ? '近'+S.range+'天' : '全部';
+  $('#chartHint').textContent = label + ' · ' + list.length + ' 次';
+  if(!list.length){
+    ['stAvg','stMax','stMin'].forEach(id=>$('#'+id).textContent='—');
+    $('#rateNum').textContent = '0';
+    $('#rateBar').style.width = '0%';
+    $('#rateHint').textContent = '这个时间段还没有记录';
+    return;
+  }
+  const vals = list.map(r=>r.value);
+  const avg = vals.reduce((a,b)=>a+b,0)/vals.length;
+  const mx = Math.max(...vals), mn = Math.min(...vals);
+  $('#stAvg').textContent = toDisp(avg);
+  $('#stMax').textContent = toDisp(mx);
+  $('#stMin').textContent = toDisp(mn);
+  const okCount = vals.filter(v=>v<=S.target).length;
+  const rate = Math.round(okCount/vals.length*100);
+  $('#rateNum').textContent = rate;
+  $('#rateBar').style.width = rate+'%';
+  $('#rateHint').textContent = label+'共 '+vals.length+' 次，'+okCount+' 次打到目标以下';
+  $('#targetShow').textContent = toDisp(S.target);
+}
+
+/* ---------------- render: chart ---------------- */
+function renderChart(){
+  const wrap = $('#chartWrap'), svg = $('#chart');
+  const W = Math.floor(wrap.clientWidth);
+  if(!W) return;
+  const H = 210, padL = 36, padR = 14, padT = 16, padB = 26;
+  const iw = W - padL - padR, ih = H - padT - padB;
+  const now = Date.now();
+  const all = sortedRecords().slice().sort((a,b)=>a.ts-b.ts);
+  let pts = all, t0, t1;
+  if(S.range){
+    t0 = now - S.range*86400000; t1 = now;
+    pts = all.filter(p=>p.ts>=t0);
+  }else{
+    if(all.length===1){ t0 = all[0].ts-86400000; t1 = all[0].ts+86400000; }
+    else if(all.length){ t0 = all[0].ts-43200000; t1 = all[all.length-1].ts+43200000; }
+    else { t0 = now-86400000; t1 = now; }
+    if(t1-t0 < 86400000){ t1 = t0 + 86400000; }
+  }
+
+  const vals = pts.map(p=>p.value);
+  let lo = Math.min(...(vals.length?vals:[S.target]), S.target) - 30;
+  let hi = Math.max(...(vals.length?vals:[420]), 420, S.target) + 30;
+  lo = Math.max(0, Math.floor(lo/50)*50);
+  hi = Math.ceil(hi/50)*50;
+  if(hi-lo < 150) hi = lo + 150;
+
+  const X = ts => padL + (ts-t0)/(t1-t0)*iw;
+  const Y = v  => padT + (hi-v)/(hi-lo)*ih;
+
+  const cs = getComputedStyle(document.documentElement);
+  const BRAND = (cs.getPropertyValue('--brand')||'#0e7c6b').trim();
+  const MUTED = (cs.getPropertyValue('--muted')||'#6b807c').trim();
+  const CARD  = (cs.getPropertyValue('--card')||'#ffffff').trim();
+
+  let bands = '';
+  const medsIn = (S.meds||[])
+    .filter(m => (m.end || Infinity) >= t0 && m.start <= t1)
+    .sort((a,b)=>a.start-b.start);
+  medsIn.forEach((m,i)=>{
+    const x0 = X(Math.max(m.start, t0));
+    const x1 = X(Math.min(m.end || t1, t1));
+    const w  = Math.max(2, x1 - x0);
+    const c  = MED_COLORS[m.color % MED_COLORS.length];
+    bands += '<rect x="'+x0.toFixed(1)+'" y="'+padT+'" width="'+w.toFixed(1)+'" height="'+ih+'" fill="'+c+'" opacity=".10"/>';
+    if(w > 54){
+      bands += '<text x="'+(x0+4).toFixed(1)+'" y="'+(padT + 11 + (i%2)*11)+'" font-size="9" fill="'+c+'" opacity=".9">'+esc(m.name)+'</text>';
+    }
+  });
+
+  let g = bands;
+  const step = (hi-lo) > 300 ? 100 : 50;
+  for(let v=lo; v<=hi; v+=step){
+    const y = Y(v);
+    g += '<line x1="'+padL+'" y1="'+y+'" x2="'+(padL+iw)+'" y2="'+y+'" stroke="'+MUTED+'" stroke-opacity=".2" stroke-width="1"/>';
+    g += '<text x="'+(padL-8)+'" y="'+(y+3.5)+'" font-size="10" fill="'+MUTED+'" text-anchor="end">'+v+'</text>';
+  }
+
+  // 目标带
+  const yb0 = Y(S.target), yb1 = Y(lo);
+  if(yb1 > yb0){
+    g += '<rect x="'+padL+'" y="'+yb0+'" width="'+iw+'" height="'+(yb1-yb0)+'" fill="'+BRAND+'" opacity=".08"/>';
+  }
+  // 目标线
+  g += '<line x1="'+padL+'" y1="'+Y(S.target)+'" x2="'+(padL+iw)+'" y2="'+Y(S.target)+'" stroke="'+BRAND+'" stroke-opacity=".8" stroke-width="1.4" stroke-dasharray="5 4"/>';
+  const ty = Math.min(H - padB - 3, Y(S.target) + 13);
+  g += '<text x="'+(padL+6)+'" y="'+ty+'" font-size="10" fill="'+BRAND+'" text-anchor="start">目标 '+toDisp(S.target)+'</text>';
+  // 420 线
+  if(420 > lo && 420 < hi){
+    g += '<line x1="'+padL+'" y1="'+Y(420)+'" x2="'+(padL+iw)+'" y2="'+Y(420)+'" stroke="#e5484d" stroke-opacity=".45" stroke-width="1.2" stroke-dasharray="3 4"/>';
+    g += '<text x="'+(padL+iw)+'" y="'+(Y(420)-5)+'" font-size="10" fill="#e5484d" opacity=".85" text-anchor="end">420</text>';
+  }
+
+  if(!pts.length){
+    g += '<text x="'+(padL+iw/2)+'" y="'+(padT+ih/2)+'" font-size="12" fill="'+MUTED+'" text-anchor="middle">该时间段暂无记录</text>';
+  }else{
+    const xy = pts.map(p=>[X(p.ts), Y(p.value)]);
+    let d = '';
+    for(let i=0;i<xy.length-1;i++){
+      const p0=xy[i-1]||xy[i], p1=xy[i], p2=xy[i+1], p3=xy[i+2]||p2;
+      const c1x=p1[0]+(p2[0]-p0[0])/6, c1y=p1[1]+(p2[1]-p0[1])/6;
+      const c2x=p2[0]-(p3[0]-p1[0])/6, c2y=p2[1]-(p3[1]-p1[1])/6;
+      if(i===0) d += 'M'+p1[0]+','+p1[1];
+      d += ' C'+c1x+','+c1y+' '+c2x+','+c2y+' '+p2[0]+','+p2[1];
+    }
+    if(xy.length===1) d = 'M'+xy[0][0]+','+xy[0][1];
+    if(xy.length>1){
+      g += '<path d="'+d+' L'+xy[xy.length-1][0]+','+(padT+ih)+' L'+xy[0][0]+','+(padT+ih)+' Z" fill="url(#grad)" opacity=".55"/>';
+    }
+    g += '<path d="'+d+'" fill="none" stroke="'+BRAND+'" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>';
+    pts.forEach((p,i)=>{
+      const st = statusOf(p.value);
+      const r = i===pts.length-1 ? 4.6 : 3.4;
+      g += '<circle cx="'+xy[i][0]+'" cy="'+xy[i][1]+'" r="'+r+'" fill="'+st.color+'" stroke="'+CARD+'" stroke-width="1.8"/>';
+      g += '<title>'+md(p.ts)+' '+hm(p.ts)+' · '+toDisp(p.value)+unitName()+(p.note?' · '+esc(p.note):'')+'</title>';
+    });
+    const last = xy[xy.length-1];
+    g += '<text x="'+last[0]+'" y="'+(last[1]-11)+'" font-size="11" font-weight="700" fill="'+BRAND+'" text-anchor="middle">'+toDisp(pts[pts.length-1].value)+'</text>';
+  }
+
+  // x 轴
+  const xs = [t0, (t0+t1)/2, t1];
+  const labels = xs.map(t=>{ const d=new Date(t); return (d.getMonth()+1)+'/'+d.getDate(); });
+  labels.forEach((lab,i)=>{
+    const x = i===0 ? padL : (i===2 ? padL+iw : padL+iw/2);
+    g += '<text x="'+x+'" y="'+(H-6)+'" font-size="10" fill="'+MUTED+'" text-anchor="'+(i===0?'start':(i===2?'end':'middle'))+'">'+lab+'</text>';
+  });
+
+  svg.setAttribute('viewBox','0 0 '+W+' '+H);
+  svg.setAttribute('width',W);
+  svg.setAttribute('height',H);
+  svg.innerHTML = '<defs><linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">'
+    + '<stop offset="0%" stop-color="#12a58c" stop-opacity=".45"/>'
+    + '<stop offset="100%" stop-color="#12a58c" stop-opacity="0"/></linearGradient></defs>' + g;
+
+  renderMedLegend(medsIn);
+}
+
+function renderMedLegend(list){
+  const el = $('#medLegend');
+  if(!el) return;
+  if(!list || !list.length){ el.style.display = 'none'; el.innerHTML = ''; return; }
+  el.style.display = 'flex';
+  el.innerHTML = list.map(m=>{
+    const c = MED_COLORS[m.color % MED_COLORS.length];
+    const range = md(m.start) + '–' + (m.end ? md(m.end) : '至今');
+    return '<span class="lg"><i style="background:'+c+'"></i>'+esc(m.name)+(m.dose?' '+esc(m.dose):'')+' · '+range+'</span>';
+  }).join('');
+}
+
+/* ---------------- render: analysis ---------------- */
+function renderAnalysis(){
+  const box = $('#analysisList');
+  const over = sortedRecords().filter(r=>r.value > S.target).slice(0,6);
+  if(!over.length){
+    box.innerHTML = '<div class="empty"><b>暂无超标记录</b>所有记录都在目标值以下，继续保持</div>';
+    return;
+  }
+  box.innerHTML = over.map(r=>{
+    const k = dayKey(r.ts), pk = prevKey(k);
+    const today = S.days[k] || {pos:[],neg:[]};
+    const prev  = S.days[pk] || {pos:[],neg:[]};
+    const tags = (arr,cls)=> (arr||[]).map(t=>'<span class="mini '+cls+'">'+esc(t)+'</span>').join('');
+    const posHtml = arr => (arr||[]).map(t=>'<span class="mini '+(TRAIN.indexOf(t)>=0?'train':'good')+'">'+esc(t)+'</span>').join('');
+    const has = o => (o.neg&&o.neg.length) || (o.pos&&o.pos.length);
+    const prevTags = has(prev) ? tags(prev.neg,'bad') + posHtml(prev.pos)
+      : '<span class="mini" style="opacity:.55">未记录</span>';
+    const todayTags = has(today) ? tags(today.neg,'bad') + posHtml(today.pos)
+      : '<span class="mini" style="opacity:.55">未记录</span>';
+    return '<div class="analysis-item">'
+      + '<div class="ai-head"><span class="ai-date">'+md(r.ts)+' '+hm(r.ts)+'</span>'
+      + '<span class="ai-val">'+toDisp(r.value)+' '+unitName()+'</span></div>'
+      + '<div class="ai-row"><span class="ai-tag">前一日</span><span class="ai-body">'+prevTags+'</span></div>'
+      + '<div class="ai-row"><span class="ai-tag">当日</span><span class="ai-body">'+todayTags+'</span></div>'
+      + (r.note? '<div class="ai-row"><span class="ai-tag">备注</span><span class="ai-body" style="color:var(--muted);font-size:12px;line-height:1.5">'+esc(r.note)+'</span></div>' : '')
+      + '</div>';
+  }).join('');
+}
+
+/* ---------------- render: settings ---------------- */
+function renderSettings(){
+  $('#targetInput').value = S.target;
+  $$('#unitSeg button').forEach(b=>b.classList.toggle('on', b.dataset.u===S.unit));
+  $$('#rangeSeg button').forEach(b=>b.classList.toggle('on', +b.dataset.r===S.range));
+}
+
+function renderAll(){
+  renderHeader(); renderEntry(); renderBehaviors(); renderMeds();
+  renderHistory(); renderStats(); renderSettings();
+  renderChart(); renderAnalysis();
+}
+
+/* ---------------- interactions ---------------- */
+$$('.tab').forEach(t=>t.addEventListener('click',()=>{
+  $$('.tab').forEach(x=>x.classList.toggle('on', x===t));
+  $$('.view').forEach(v=>v.classList.toggle('hidden', v.id !== 'v-'+t.dataset.view));
+  window.scrollTo(0,0);
+  if(t.dataset.view==='analysis') requestAnimationFrame(()=>{ renderChart(); });
+}));
+
+$('#valueInput').addEventListener('input', e=>{
+  e.target.value = e.target.value.replace(/[^\d.]/g,'').replace(/(\..*)\./g,'$1');
+});
+$$('.round-btn').forEach(b=>b.addEventListener('click',()=>{
+  const inp = $('#valueInput');
+  const dir = Math.sign(+b.dataset.step);
+  const cur = parseFloat(inp.value) || (S.unit==='umol' ? 360 : 6.1);
+  const next = cur + dir * (S.unit==='umol' ? 5 : 0.1);
+  inp.value = S.unit==='umol' ? String(Math.max(0,Math.round(next))) : Math.max(0,next).toFixed(1);
+}));
+
+$('#saveBtn').addEventListener('click', ()=>{
+  const inp = $('#valueInput');
+  const raw = parseFloat(inp.value);
+  if(!isFinite(raw) || raw<=0){ toast('请输入尿酸值'); inp.focus(); return; }
+  const v = fromDisp(raw);
+  if(v < 50 || v > 1500){ toast('数值超出常见范围（50–1500 μmol/L）'); return; }
+  S.records.push({id:uid(), ts:Date.now(), value:v, note:$('#noteInput').value.trim()});
+  persist();
+  inp.value = ''; $('#noteInput').value = '';
+  renderAll();
+  toast('已保存 · '+toDisp(v)+' '+unitName());
+  if(navigator.vibrate) navigator.vibrate(12);
+});
+
+document.addEventListener('click', e=>{
+  const chip = e.target.closest('[data-behav]');
+  if(chip){
+    const k = dayKey(Date.now());
+    const kind = chip.dataset.behav, tag = chip.dataset.tag;
+    const d = S.days[k] || (S.days[k] = {pos:[],neg:[]});
+    d[kind] = d[kind] || [];
+    const i = d[kind].indexOf(tag);
+    if(i>=0) d[kind].splice(i,1); else d[kind].push(tag);
+    if(!d.pos.length && !d.neg.length) delete S.days[k];
+    persist(); renderBehaviors(); renderHeader();
+    return;
+  }
+  const rec = e.target.closest('.rec');
+  if(rec){ openEdit(rec.dataset.id); return; }
+  const med = e.target.closest('.med-row');
+  if(med){ openMedSheet(med.dataset.mid); }
+});
+
+/* ---------------- sheets ---------------- */
+function openSheetEl(id){
+  closeAllSheets();
+  $('#scrim').classList.add('show');
+  $('#'+id).classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeAllSheets(){
+  $('#editSheet').classList.remove('open');
+  $('#medSheet').classList.remove('open');
+  $('#scrim').classList.remove('show');
+  document.body.style.overflow = '';
+}
+
+function openEdit(id){
+  const r = S.records.find(x=>x.id===id);
+  if(!r) return;
+  editId = id;
+  $('#eValue').value = Math.round(r.value);
+  const d = new Date(r.ts);
+  $('#eTime').value = d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+'T'+pad(d.getHours())+':'+pad(d.getMinutes());
+  $('#eNote').value = r.note || '';
+  openSheetEl('editSheet');
+}
+function closeEdit(){ editId = null; closeAllSheets(); }
+
+/* ---------------- med sheet ---------------- */
+function openMedSheet(id){
+  const m = id ? S.meds.find(x=>x.id===id) : null;
+  medEditId = m ? m.id : null;
+  $('#medTitle').textContent = m ? '编辑用药' : '添加用药';
+  $('#mName').value = m ? m.name : '';
+  $('#mDose').value = m ? m.dose : '';
+  $('#mStart').value = m ? tsToInput(m.start) : tsToInput(Date.now());
+  $('#mEnd').value = (m && m.end) ? tsToInput(m.end) : '';
+  $('#mDelete').style.display = m ? '' : 'none';
+  openSheetEl('medSheet');
+  setTimeout(()=>{ try{ $('#mName').focus(); }catch(e){} }, 260);
+}
+$('#addMedBtn').addEventListener('click', ()=>openMedSheet(null));
+$('#mCancel').addEventListener('click', ()=>{ medEditId = null; closeAllSheets(); });
+$('#scrim').addEventListener('click', ()=>{ editId = null; medEditId = null; closeAllSheets(); });
+$('#eCancel').addEventListener('click', closeEdit);
+$('#mSave').addEventListener('click', ()=>{
+  const name = ($('#mName').value || '').trim();
+  if(!name){ toast('请填药名'); $('#mName').focus(); return; }
+  const start = inputToTs($('#mStart').value, false);
+  if(start === null){ toast('请选开始日期'); return; }
+  const end = $('#mEnd').value ? inputToTs($('#mEnd').value, true) : null;
+  if(end !== null && end < start){ toast('结束日期不能早于开始'); return; }
+  const dose = ($('#mDose').value || '').trim();
+  if(medEditId){
+    const m = S.meds.find(x=>x.id===medEditId);
+    if(m){ m.name = name; m.dose = dose; m.start = start; m.end = end; }
+  }else{
+    S.meds.push({id:uid(), name, dose, start, end, color: S.meds.length % MED_COLORS.length});
+  }
+  persist(); medEditId = null; closeAllSheets(); renderAll(); toast('用药已保存');
+});
+$('#mDelete').addEventListener('click', ()=>{
+  if(!medEditId) return;
+  if(!confirm('删除这条用药记录？')) return;
+  S.meds = S.meds.filter(x=>x.id !== medEditId);
+  persist(); medEditId = null; closeAllSheets(); renderAll(); toast('已删除');
+});
+$('#eSave').addEventListener('click', ()=>{
+  const r = S.records.find(x=>x.id===editId);
+  if(!r) return;
+  const v = parseFloat($('#eValue').value);
+  if(!isFinite(v) || v<50 || v>1500){ toast('请输入 50–1500 之间的数值'); return; }
+  const t = $('#eTime').value;
+  if(t){ const ts = new Date(t).getTime(); if(isFinite(ts)) r.ts = ts; }
+  r.value = v;
+  r.note = $('#eNote').value.trim();
+  persist(); closeEdit(); renderAll(); toast('已更新');
+});
+$('#eDelete').addEventListener('click', ()=>{
+  if(!editId) return;
+  if(!confirm('删除这条记录？')) return;
+  S.records = S.records.filter(x=>x.id!==editId);
+  persist(); closeEdit(); renderAll(); toast('已删除');
+});
+
+/* ---------------- settings events ---------------- */
+$('#targetInput').addEventListener('change', e=>{
+  let v = Math.round(+e.target.value);
+  if(!isFinite(v)) v = 360;
+  v = Math.min(600, Math.max(100, v));
+  S.target = v; persist(); renderAll(); toast('目标值已设为 '+v);
+});
+$$('#unitSeg button').forEach(b=>b.addEventListener('click',()=>{
+  S.unit = b.dataset.u; persist(); renderAll();
+}));
+$$('#rangeSeg button').forEach(b=>b.addEventListener('click',()=>{
+  S.range = +b.dataset.r; persist(); renderStats(); renderSettings(); renderChart();
+}));
+
+/* ---------------- export ---------------- */
+function download(name, text, type){
+  const blob = new Blob([text], {type:type||'text/plain;charset=utf-8'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = name;
+  document.body.appendChild(a); a.click();
+  setTimeout(()=>{ URL.revokeObjectURL(url); a.remove(); }, 400);
+}
+function csvCell(s){ s = String(s==null?'':s); return /[",\n\r]/.test(s) ? '"'+s.replace(/"/g,'""')+'"' : s; }
+function stamp(){ const d=new Date(); return d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate()); }
+
+$('#exportCsv').addEventListener('click', ()=>{
+  if(!S.records.length){ toast('还没有记录'); return; }
+  const medsOn = ts => (S.meds||[]).filter(m=>m.start<=ts && (!m.end||m.end>=ts)).map(m=>m.name+(m.dose?' '+m.dose:'')).join('、');
+  const rows = [['日期','时间','尿酸(μmol/L)','尿酸(mg/dL)','状态','用药','备注']];
+  for(const r of sortedRecords()){
+    const st = statusOf(r.value);
+    rows.push([dayKey(r.ts), hm(r.ts), Math.round(r.value), (r.value/MGD).toFixed(1), st.label, medsOn(r.ts), r.note||'']);
+  }
+  const csv = '\uFEFF' + rows.map(x=>x.map(csvCell).join(',')).join('\r\n');
+  download('尿酸记录_'+stamp()+'.csv', csv, 'text/csv;charset=utf-8');
+  toast('已导出 CSV');
+});
+
+$('#exportJson').addEventListener('click', ()=>{
+  const data = Object.assign({}, S, {exportedAt:new Date().toISOString(), app:'uric-acid-personal', version:1});
+  download('尿酸备份_'+stamp()+'.json', JSON.stringify(data,null,2), 'application/json');
+  toast('已导出备份');
+});
+
+/* ---------------- import ---------------- */
+$('#importBtn').addEventListener('click', ()=>$('#fileInput').click());
+$('#fileInput').addEventListener('change', e=>{
+  const f = e.target.files && e.target.files[0];
+  if(!f) return;
+  const reader = new FileReader();
+  reader.onload = ()=>{
+    try{
+      const txt = String(reader.result).replace(/^\uFEFF/,'');
+      if(/\.json$/i.test(f.name) || /^\s*[{[]/.test(txt)) importJson(txt);
+      else importCsv(txt);
+    }catch(err){
+      console.error(err);
+      toast('导入失败：文件格式看不懂');
+    }
+    e.target.value = '';
+  };
+  reader.readAsText(f, 'utf-8');
+});
+
+function importJson(txt){
+  const p = JSON.parse(txt);
+  const recs = Array.isArray(p.records) ? p.records : (Array.isArray(p) ? p : null);
+  if(!recs) throw new Error('no records');
+  let added = 0;
+  const have = new Set(S.records.map(r=>r.id));
+  for(const r of recs){
+    const value = +r.value, ts = r.ts ? +r.ts : (r.date ? keyToTs(r.date) : NaN);
+    if(!isFinite(value) || !isFinite(ts)) continue;
+    const id = r.id || uid();
+    if(have.has(id)) continue;
+    S.records.push({id, ts, value, note:String(r.note||'')});
+    have.add(id); added++;
+  }
+  if(p.days && typeof p.days==='object'){
+    for(const [k,v] of Object.entries(p.days)){
+      if(!S.days[k]) S.days[k] = {pos:[],neg:[]};
+      for(const kind of ['pos','neg']){
+        const arr = (v && v[kind]) || [];
+        for(const t of arr) if(!S.days[k][kind].includes(t)) S.days[k][kind].push(t);
+      }
+    }
+  }
+  if(Array.isArray(p.meds)){
+    const haveM = new Set(S.meds.map(m=>m.id));
+    for(const m of p.meds){
+      if(!m || !m.name || !isFinite(m.start)) continue;
+      const id = m.id || uid();
+      if(haveM.has(id)) continue;
+      S.meds.push({
+        id,
+        name: String(m.name).slice(0,20),
+        dose: String(m.dose||'').slice(0,20),
+        start: +m.start,
+        end: isFinite(m.end) ? +m.end : null,
+        color: Math.abs(+m.color||0) % MED_COLORS.length
+      });
+      haveM.add(id);
+    }
+  }
+  if(!S.records.length) throw new Error('empty');
+  persist(); renderAll();
+  toast('导入成功，新增 '+added+' 条');
+}
+
+function parseCsv(text){
+  const rows = []; let row = [], cell = '', q = false;
+  for(let i=0;i<text.length;i++){
+    const c = text[i];
+    if(q){
+      if(c === '"'){ if(text[i+1]==='"'){ cell+='"'; i++; } else q=false; }
+      else cell += c;
+    }else{
+      if(c === '"') q = true;
+      else if(c === ','){ row.push(cell); cell=''; }
+      else if(c === '\n'){ row.push(cell); rows.push(row); row=[]; cell=''; }
+      else if(c === '\r'){ /* skip */ }
+      else cell += c;
+    }
+  }
+  if(cell.length || row.length){ row.push(cell); rows.push(row); }
+  return rows.filter(r=>r.some(c=>String(c).trim()!==''));
+}
+
+function importCsv(txt){
+  const rows = parseCsv(txt);
+  if(rows.length < 2) throw new Error('empty');
+  const head = rows[0].map(h=>String(h).trim().toLowerCase());
+  const iDate = head.findIndex(h=>h.includes('日期')||h==='date');
+  const iTime = head.findIndex(h=>h.includes('时间')||h==='time');
+  const iVal  = head.findIndex(h=>h.includes('尿酸')||h.includes('uric'));
+  const iNote = head.findIndex(h=>h.includes('备注')||h.includes('note')||h.includes('comment'));
+  if(iDate<0 || iVal<0) throw new Error('bad header');
+
+  let added = 0;
+  const seen = new Set(S.records.map(r=>r.ts+'|'+Math.round(r.value)));
+  for(let i=1;i<rows.length;i++){
+    const r = rows[i];
+    const ds = String(r[iDate]||'').trim().replace(/[\/.]/g,'-');
+    const m = ds.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+    if(!m) continue;
+    let ts = new Date(+m[1], +m[2]-1, +m[3]).getTime();
+    if(iTime>=0){
+      const tm = String(r[iTime]||'').match(/^(\d{1,2}):(\d{1,2})/);
+      if(tm) ts += (+tm[1])*3600000 + (+tm[2])*60000;
+    }
+    let v = parseFloat(String(r[iVal]||'').replace(/[^\d.\-]/g,''));
+    if(!isFinite(v)) continue;
+    if(v < 40) v = v * MGD;           // 看起来是 mg/dL
+    if(v < 50 || v > 1500) continue;
+    const key = ts+'|'+Math.round(v);
+    if(seen.has(key)) continue;
+    seen.add(key);
+    S.records.push({id:uid(), ts, value:v, note:(iNote>=0? String(r[iNote]||'').trim():'')});
+    added++;
+  }
+  if(!added && !S.records.length) throw new Error('no rows');
+  persist(); renderAll();
+  toast('导入成功，新增 '+added+' 条');
+}
+
+/* ---------------- clear / demo ---------------- */
+$('#clearBtn').addEventListener('click', ()=>{
+  if(!S.records.length && !Object.keys(S.days).length){ toast('已经是空的了'); return; }
+  if(!confirm('确定清空全部记录？建议先导出备份，此操作无法撤销。')) return;
+  S.records = []; S.days = {}; persist(); renderAll(); toast('已清空');
+});
+
+$('#demoBtn').addEventListener('click', ()=>{
+  if(S.records.length && !confirm('会追加一组演示数据，继续？')) return;
+  const base = new Date(); base.setHours(8,10,0,0);
+  const demo = [
+    [32,468,'体检发现偏高，医生让控制饮食'],[28,442,''],[24,455,'前一晚喝了酒'],
+    [20,421,''],[17,409,'开始每天喝水 2L'],[14,398,''],
+    [11,386,'吃了火锅'],[8,372,''],[6,358,'晨起空腹'],
+    [4,366,'熬夜看球'],[2,349,''],[0,341,'复查，医生说不错']
+  ];
+  for(const [d,v,note] of demo){
+    S.records.push({id:uid(), ts:base.getTime()-d*86400000, value:v, note});
+  }
+  // 四分化轮转：胸 → 腿 → 肩 → 背 → 有氧
+  const SPLIT = ['胸','腿','肩','背','有氧'];
+  for(let d=0; d<=14; d++){
+    const k = dayKey(base.getTime() - d*86400000);
+    const pos = [SPLIT[d % 5]];
+    if(d % 3 === 0) pos.push('多喝水');
+    const neg = [];
+    if(d === 4) neg.push('熬夜');
+    if(d === 5) neg.push('饮酒','烧烤');
+    if(d === 9) neg.push('火锅');
+    if(d === 11) neg.push('火锅');
+    S.days[k] = {pos, neg};
+  }
+  if(!S.meds.length){
+    S.meds.push({id:uid(), name:'非布司他', dose:'40mg', start:base.getTime()-16*86400000, end:null, color:0});
+    S.meds.push({id:uid(), name:'碳酸氢钠', dose:'1g', start:base.getTime()-34*86400000, end:base.getTime()-21*86400000, color:1});
+  }
+  persist(); renderAll();
+  showView('analysis');
+  toast('已载入演示数据');
+});
+
+function showView(name){
+  $$('.tab').forEach(x=>x.classList.toggle('on', x.dataset.view===name));
+  $$('.view').forEach(v=>v.classList.toggle('hidden', v.id !== 'v-'+name));
+  window.scrollTo(0,0);
+  if(name==='analysis') requestAnimationFrame(renderChart);
+}
+
+/* ---------------- boot ---------------- */
+let rt;
+window.addEventListener('resize', ()=>{ clearTimeout(rt); rt = setTimeout(renderChart, 150); });
+
+renderAll();
+
+if(location.protocol !== 'file:' && 'serviceWorker' in navigator){
+  navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+})();
+</script>
+</body>
+</html>
