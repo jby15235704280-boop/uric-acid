@@ -361,6 +361,7 @@ h1,h2,h3,p{margin:0}
       <button class="btn ghost" id="exportCsv">导出 CSV（给医生看）</button>
       <button class="btn ghost" id="exportJson">导出备份 JSON</button>
       <button class="btn ghost" id="importBtn">导入（CSV / JSON）</button>
+      <button class="btn ghost" id="pasteBtn">粘贴导入（从文本）</button>
       <input type="file" id="fileInput" accept=".json,.csv,text/csv,application/json" hidden>
       <button class="btn danger" id="clearBtn">清空全部数据</button>
     </div>
@@ -441,6 +442,19 @@ h1,h2,h3,p{margin:0}
     <button class="btn primary" id="mSave" style="margin:0">保存</button>
   </div>
   <button class="btn plain" id="mCancel">取消</button>
+</div>
+
+<div class="sheet" id="pasteSheet" role="dialog" aria-modal="true" aria-label="粘贴导入">
+  <div class="sheet-grab"></div>
+  <h3>粘贴导入</h3>
+  <p class="hint" style="margin-bottom:12px">把备份 JSON 或 CSV 的全部内容粘贴进来，点「导入」。已有的记录会自动去重。</p>
+  <div class="field">
+    <textarea id="pasteArea" rows="8" placeholder='{"records":[{"ts":1788157320000,"value":264,"note":""}]}'></textarea>
+  </div>
+  <div class="sheet-actions">
+    <button class="btn plain" id="pasteCancel" style="margin:0">取消</button>
+    <button class="btn primary" id="pasteDo" style="margin:0">导入</button>
+  </div>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -830,7 +844,7 @@ $$('.tab').forEach(t=>t.addEventListener('click',()=>{
   $$('.tab').forEach(x=>x.classList.toggle('on', x===t));
   $$('.view').forEach(v=>v.classList.toggle('hidden', v.id !== 'v-'+t.dataset.view));
   window.scrollTo(0,0);
-  if(t.dataset.view==='analysis') requestAnimationFrame(()=>{ renderChart(); });
+  if(t.dataset.view==='analysis'){ renderChart(); requestAnimationFrame(renderChart); }
 }));
 
 $('#valueInput').addEventListener('input', e=>{
@@ -887,6 +901,7 @@ function openSheetEl(id){
 function closeAllSheets(){
   $('#editSheet').classList.remove('open');
   $('#medSheet').classList.remove('open');
+  $('#pasteSheet').classList.remove('open');
   $('#scrim').classList.remove('show');
   document.body.style.overflow = '';
 }
@@ -1126,6 +1141,25 @@ function importCsv(txt){
   toast('导入成功，新增 '+added+' 条');
 }
 
+/* ---------------- paste import ---------------- */
+$('#pasteBtn').addEventListener('click', ()=>{
+  $('#pasteArea').value = '';
+  openSheetEl('pasteSheet');
+});
+$('#pasteCancel').addEventListener('click', closeAllSheets);
+$('#pasteDo').addEventListener('click', ()=>{
+  const raw = ($('#pasteArea').value || '').replace(/^\uFEFF/, '').trim();
+  if(!raw){ toast('先把内容粘贴进来'); return; }
+  try{
+    if(/^\s*[{[]/.test(raw)) importJson(raw);
+    else importCsv(raw);
+    closeAllSheets();
+  }catch(err){
+    console.warn(err);
+    toast('导入失败：内容格式不对');
+  }
+});
+
 /* ---------------- clear / demo ---------------- */
 $('#clearBtn').addEventListener('click', ()=>{
   if(!S.records.length && !Object.keys(S.days).length){ toast('已经是空的了'); return; }
@@ -1171,7 +1205,7 @@ function showView(name){
   $$('.tab').forEach(x=>x.classList.toggle('on', x.dataset.view===name));
   $$('.view').forEach(v=>v.classList.toggle('hidden', v.id !== 'v-'+name));
   window.scrollTo(0,0);
-  if(name==='analysis') requestAnimationFrame(renderChart);
+  if(name==='analysis'){ renderChart(); requestAnimationFrame(renderChart); }
 }
 
 /* ---------------- boot ---------------- */
